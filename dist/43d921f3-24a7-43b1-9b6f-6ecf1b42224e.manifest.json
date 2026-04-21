@@ -1,0 +1,60 @@
+{
+  "id": "43d921f3-24a7-43b1-9b6f-6ecf1b42224e",
+  "alias": "CreativeAssetsDetailWebPart",
+  "componentType": "WebPart",
+  "version": "0.0.1",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "TeamsPersonalApp",
+    "TeamsTab",
+    "SharePointFullPage"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": {
+        "default": "Advanced"
+      },
+      "title": {
+        "default": "CreativeAssetsDetail"
+      },
+      "description": {
+        "default": "CreativeAssetsDetail description"
+      },
+      "officeFabricIconFontName": "Page",
+      "properties": {
+        "description": "CreativeAssetsDetail"
+      }
+    }
+  ],
+  "loaderConfig": {
+    "internalModuleBaseUrls": [
+      "https://localhost:4321/dist/"
+    ],
+    "entryModuleId": "creative-assets-detail-web-part",
+    "scriptResources": {
+      "creative-assets-detail-web-part": {
+        "type": "path",
+        "path": "creative-assets-detail-web-part_7cbb3c08344ba49ab68f.js"
+      },
+      "@microsoft/sp-webpart-base": {
+        "type": "component",
+        "id": "974a7777-0990-4136-8fa6-95d80114c2e0",
+        "version": "1.21.1"
+      },
+      "@microsoft/sp-http": {
+        "type": "component",
+        "id": "c07208f0-ea3b-4c1a-9965-ac1b825211a6",
+        "version": "1.21.1"
+      },
+      "@microsoft/sp-lodash-subset": {
+        "type": "component",
+        "id": "73e1dc6c-8441-42cc-ad47-4bd3659f8a3a",
+        "version": "1.21.1"
+      }
+    }
+  }
+}

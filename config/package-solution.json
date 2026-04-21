@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "creative-assets-detail-client-side-solution",
+    "id": "f0a8490f-79f4-4e02-9931-f785ab4be969",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "CreativeAssetsDetail description"
+      },
+      "longDescription": {
+        "default": "CreativeAssetsDetail description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "creative-assets-detail Feature",
+        "description": "The feature that activates elements of the creative-assets-detail solution.",
+        "id": "7e158e72-b9f2-44f6-947a-be8a72bda63d",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/creative-assets-detail.sppkg"
+  }
+}
